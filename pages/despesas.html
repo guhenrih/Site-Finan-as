@@ -1,0 +1,32 @@
+<section class="card">
+  <h2>Despesas</h2>
+
+  <h3 style="margin-top:8px">Cartões de Crédito</h3>
+  <div style="margin-top:8px;">
+    <input id="cartaoNome" type="text" placeholder="Nome do cartão (ex: Nubank)" />
+    <button id="addCartaoBtn" class="btn" style="margin-top:8px;">Adicionar cartão</button>
+    <div id="listaCartoes" style="margin-top:12px;"></div>
+  </div>
+
+  <hr style="margin:16px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+  <h3>Despesas Gerais</h3>
+  <form id="formDespesa" class="form-row" onsubmit="return false;" style="margin-top:12px;">
+    <input id="despesaNome" type="text" placeholder="Descrição (ex: Mercado)" />
+    <input id="despesaValor" type="number" placeholder="Valor (ex: 45.90)" step="0.01" min="0.01" />
+    <select id="despesaCategoria">
+      <option value="geral">Geral</option>
+      <option value="alimentacao">Alimentação</option>
+      <option value="transporte">Transporte</option>
+      <option value="lazer">Lazer</option>
+    </select>
+    <input id="despesaData" type="date" />
+    <div style="display:flex;gap:8px;align-items:center;">
+      <button id="despesaBtn" class="btn">Adicionar</button>
+      <button id="despesaCancelEdit" class="btn-sm" style="display:none;">Cancelar edição</button>
+    </div>
+  </form>
+
+  <h3 style="margin-top:14px;">Lista de Despesas Gerais</h3>
+  <ul id="listaDespesasGerais"></ul>
+</section>

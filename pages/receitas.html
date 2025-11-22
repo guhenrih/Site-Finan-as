@@ -1,0 +1,21 @@
+<section class="card">
+  <h2>Receitas</h2>
+
+  <form id="formReceita" class="form-row" onsubmit="return false;" style="margin-top:12px;">
+    <input id="receitaNome" type="text" placeholder="Descrição (ex: Salário)" />
+    <input id="receitaValor" type="number" placeholder="Valor (ex: 1200.00)" step="0.01" min="0.01" />
+    <select id="receitaCategoria">
+      <option value="salario">Salário</option>
+      <option value="extra">Ganhos extras</option>
+      <option value="outros">Outros</option>
+    </select>
+    <input id="receitaData" type="date" />
+    <div style="display:flex;gap:8px;align-items:center;">
+      <button id="receitaBtn" class="btn">Adicionar</button>
+      <button id="receitaCancelEdit" class="btn-sm" style="display:none;">Cancelar edição</button>
+    </div>
+  </form>
+
+  <h3 style="margin-top:14px;">Lista de Receitas</h3>
+  <ul id="listaReceitas"></ul>
+</section>
